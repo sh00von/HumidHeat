@@ -1,0 +1,29 @@
+# NEVER push manuscript files or build artifacts to public code repositories
+manuscript/
+*.pdf
+*.tex
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+plan.md
+
+# Large raw/interim/processed data files (hosted separately on Zenodo)
+data/
+*.parquet
+*.tif
+*.tiff
+*.zip
+
+# Python / environment artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

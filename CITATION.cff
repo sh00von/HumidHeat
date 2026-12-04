@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use the HumidHeat software or Bangladesh benchmark dataset, please cite this work."
+title: "HumidHeat: A Reproducible, All-Weather, Uncertainty-Quantified Humid Heat Stress Framework and 23-Year Bangladesh Benchmark (2003-2025)"
+version: "1.0.0"
+date-released: "2026-12-04"
+authors:
+  - family-names: Shovon
+    given-names: Md. Minaruzzaman
+    affiliation: "Department of Water Resources Engineering (WRE), Chittagong University of Engineering & Technology (CUET), Chattogram, Bangladesh"
+    email: "minar.svn@gmail.com"
+keywords:
+  - humid heat stress
+  - wet-bulb temperature
+  - Earth System Science Data
+  - Google Earth Engine
+  - spatial downscaling
+  - conformal prediction
+  - Bangladesh
+license: "MIT"
+license-url: "https://opensource.org/licenses/MIT"
