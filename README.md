@@ -1,4 +1,4 @@
-# HumidHeat: A Reproducible, All-Weather, Uncertainty-Quantified Humid Heat Stress Framework
+# HumidHeat: An All-Weather Humid Heat Pipeline and 23-Year Bangladesh Dataset (2003–2025)
 
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
