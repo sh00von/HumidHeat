@@ -1,5 +1,7 @@
 # HumidHeat: All-Weather Humid Heat Stress Dataset for Bangladesh
 
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24828307.svg)](https://doi.org/10.5281/zenodo.24828307)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24829546.svg)](https://doi.org/10.5281/zenodo.24829546)
 [![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -119,7 +121,7 @@ python src/10_plot_spatial_maps.py
 
 ## Delivered Dataset Products (Bangladesh 2003–2025 Benchmark)
 
-Pre-computed datasets are deposited externally (Zenodo link / DOI upon publication) under `data/processed/` so downstream users can skip raw satellite processing:
+Pre-computed datasets (`32` files, `346.73 MB`) are archived under a CC BY 4.0 license on Zenodo ([https://doi.org/10.5281/zenodo.24829546](https://doi.org/10.5281/zenodo.24829546)) so downstream users can skip raw satellite processing:
 
 * `BD_HumidHeat_64Districts_Daily_2003_2025.parquet` / `.csv` (`537,664 x 31`): Daily 64-district series with temperature, humidity, heat-stress indices (`Tw`, `HI`, `sWBGT`, `AT`), `CDD24`/`CDD26`, heatwave flags, `pi90_*`, and `qa_lst_clear_flag`.
 * `BD_HumidHeat_64Districts_Monthly_2003_2025.csv` (`17,664 x 23`) & `BD_HumidHeat_64Districts_Annual_2003_2025.csv` (`1,472 x 21`): Monthly and annual district summaries with population-weighted person-days of exposure.

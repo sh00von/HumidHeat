@@ -3,6 +3,9 @@ message: "If you use the HumidHeat software or Bangladesh benchmark dataset, ple
 title: "HumidHeat: All-Weather Humid Heat Stress Dataset for Bangladesh"
 version: "1.0.0"
 date-released: "2026-12-04"
+doi: "10.5281/zenodo.24829546"
+repository-code: "https://github.com/sh00von/HumidHeat"
+url: "https://doi.org/10.5281/zenodo.24828307"
 authors:
   - family-names: Shovon
     given-names: Md. Minaruzzaman
