@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use the HumidHeat software or Bangladesh benchmark dataset, please cite this work."
-title: "HumidHeat: An All-Weather Humid Heat Pipeline and 23-Year Bangladesh Dataset (2003-2025)"
+title: "HumidHeat: All-Weather Humid Heat Stress Dataset for Bangladesh"
 version: "1.0.0"
 date-released: "2026-12-04"
 authors:
